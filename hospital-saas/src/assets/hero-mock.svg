@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#04243a"/>
+      <stop offset="100%" stop-color="#021428"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)" rx="16"/>
+  <g fill="#ffffff" opacity="0.06">
+    <rect x="40" y="40" width="320" height="220" rx="8"/>
+    <rect x="380" y="40" width="480" height="120" rx="8"/>
+    <rect x="40" y="280" width="820" height="200" rx="8"/>
+  </g>
+  <text x="48" y="86" fill="#9BD6FF" font-family="Outfit, Arial, sans-serif" font-size="22" font-weight="700">MediCore Dashboard</text>
+  <text x="48" y="116" fill="#E6F0FF" font-family="Outfit, Arial, sans-serif" font-size="14">Patients · Appointments · Billing · ICU</text>
+</svg>
